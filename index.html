@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A 48-hour lead-capture review and ready-to-paste copy package for independent home-service businesses.">
+  <title>Lead Capture Fix Pack — 48-hour website conversion review</title>
+  <style>
+    /* Surface: Decide / Learn. One offer per section; evidence and scope beat decoration. */
+    :root {
+      --paper: #f4f0e8;
+      --paper-2: #fffdf8;
+      --ink: #18201d;
+      --muted: #5f6863;
+      --line: #cfc9bd;
+      --accent: #c7432f;
+      --accent-dark: #923020;
+      --green: #234f3d;
+      --max: 1120px;
+      --radius: 6px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.55;
+      text-rendering: optimizeLegibility;
+    }
+    a { color: inherit; }
+    button, input, select, textarea { font: inherit; }
+    button, .button { min-height: 48px; }
+    .wrap { width: min(calc(100% - 40px), var(--max)); margin-inline: auto; }
+    .eyebrow {
+      margin: 0 0 14px;
+      color: var(--accent-dark);
+      font-size: .78rem;
+      font-weight: 800;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+    header {
+      border-bottom: 1px solid var(--line);
+      background: rgba(244,240,232,.96);
+    }
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 72px;
+      gap: 24px;
+    }
+    .wordmark { font-family: Georgia, serif; font-weight: 700; font-size: 1.05rem; text-decoration: none; }
+    .nav-note { color: var(--muted); font-size: .88rem; text-align: right; }
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.28fr) minmax(300px, .72fr);
+      gap: clamp(38px, 7vw, 92px);
+      padding-block: clamp(72px, 10vw, 132px) 88px;
+      align-items: start;
+    }
+    h1, h2 { font-family: Georgia, 'Times New Roman', serif; text-wrap: balance; }
+    h1 { margin: 0; font-size: clamp(3rem, 6.7vw, 6.4rem); line-height: .96; letter-spacing: -.045em; max-width: 850px; }
+    h1 em { color: var(--accent); font-style: normal; }
+    .lede { max-width: 680px; margin: 30px 0 0; font-size: clamp(1.1rem, 1.8vw, 1.35rem); color: #3f4743; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 34px; }
+    .button {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 12px 20px; border: 1px solid var(--ink); border-radius: var(--radius);
+      background: var(--ink); color: var(--paper-2); font-weight: 750; text-decoration: none;
+      cursor: pointer; transition: transform .15s ease, background .15s ease;
+    }
+    .button:hover { transform: translateY(-1px); background: #2d3732; }
+    .button.secondary { background: transparent; color: var(--ink); }
+    .button.secondary:hover { background: var(--paper-2); }
+    .price-note { margin: 14px 0 0; color: var(--muted); font-size: .9rem; }
+    .side-proof { border-top: 4px solid var(--accent); padding-top: 22px; }
+    .side-proof h2 { margin: 0; font-size: 1.65rem; }
+    .side-proof ol { padding-left: 1.25rem; margin: 22px 0 0; }
+    .side-proof li { padding: 10px 0 16px; border-bottom: 1px solid var(--line); }
+    .side-proof strong { display: block; margin-bottom: 2px; }
+    section { padding-block: clamp(72px, 9vw, 112px); border-top: 1px solid var(--line); }
+    .section-head { display: grid; grid-template-columns: .7fr 1.3fr; gap: 44px; align-items: end; margin-bottom: 48px; }
+    h2 { margin: 0; font-size: clamp(2.25rem, 4.8vw, 4.4rem); line-height: 1; letter-spacing: -.035em; }
+    .section-intro { margin: 0; max-width: 650px; color: var(--muted); font-size: 1.08rem; }
+    .deliverables { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--ink); }
+    .deliverables li {
+      display: grid; grid-template-columns: 64px 1fr minmax(160px, .55fr); gap: 20px;
+      padding: 24px 0; border-bottom: 1px solid var(--line); align-items: start;
+    }
+    .num { color: var(--accent); font-family: Georgia, serif; font-size: 1.3rem; }
+    .deliverables strong { font-size: 1.08rem; }
+    .deliverables span:last-child { color: var(--muted); }
+    .price-band { background: var(--green); color: #f8f1e5; }
+    .price-band .eyebrow { color: #f0b6a8; }
+    .price-layout { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(40px, 8vw, 110px); align-items: start; }
+    .amount { font-family: Georgia, serif; font-size: clamp(4.5rem, 10vw, 8.5rem); line-height: .8; letter-spacing: -.05em; }
+    .amount sup { font: 700 .9rem Arial, sans-serif; letter-spacing: 0; vertical-align: top; margin-left: 8px; }
+    .price-copy { font-size: 1.13rem; max-width: 520px; }
+    .plain-list { padding: 0; margin: 28px 0; list-style: none; }
+    .plain-list li { border-top: 1px solid rgba(255,255,255,.24); padding: 12px 0; }
+    .scope-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--line); border: 1px solid var(--line); }
+    .scope { background: var(--paper-2); padding: clamp(26px, 4vw, 48px); }
+    .scope h3 { font: 700 1.1rem Arial, sans-serif; margin: 0 0 18px; }
+    .scope ul { margin: 0; padding-left: 1.1rem; }
+    .scope li { margin-bottom: 10px; }
+    .scope.no h3 { color: var(--accent-dark); }
+    .request { display: grid; grid-template-columns: .8fr 1.2fr; gap: clamp(40px, 8vw, 100px); }
+    form { display: grid; gap: 17px; }
+    label { display: grid; gap: 7px; font-weight: 700; font-size: .9rem; }
+    input, select, textarea {
+      width: 100%; min-height: 48px; border: 1px solid #9f9a90; border-radius: 4px;
+      background: var(--paper-2); color: var(--ink); padding: 11px 12px;
+    }
+    textarea { min-height: 96px; resize: vertical; }
+    input:focus, select:focus, textarea:focus, button:focus-visible, a:focus-visible { outline: 3px solid #e69a7f; outline-offset: 3px; }
+    .form-note, .status { color: var(--muted); font-size: .86rem; }
+    .status { min-height: 1.4em; color: var(--green); font-weight: 700; }
+    details { border-top: 1px solid var(--line); padding: 20px 0; }
+    details:last-child { border-bottom: 1px solid var(--line); }
+    summary { cursor: pointer; font-weight: 750; }
+    details p { max-width: 760px; color: var(--muted); }
+    footer { padding: 34px 0 54px; border-top: 1px solid var(--line); color: var(--muted); font-size: .85rem; }
+    @media (max-width: 800px) {
+      .hero, .section-head, .price-layout, .request { grid-template-columns: 1fr; }
+      .hero { padding-top: 64px; }
+      .deliverables li { grid-template-columns: 46px 1fr; }
+      .deliverables li span:last-child { grid-column: 2; }
+      .scope-grid { grid-template-columns: 1fr; }
+      .nav-note { display: none; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="wrap" aria-label="Main navigation">
+      <a class="wordmark" href="#top">Lead Capture Fix Pack</a>
+      <span class="nav-note">Independent home-service businesses<br>48-hour fixed-scope review</span>
+    </nav>
+  </header>
+
+  <main id="top">
+    <div class="hero wrap">
+      <div>
+        <p class="eyebrow">More clarity before more ad spend</p>
+        <h1>Fix the path from <em>visit</em> to service request.</h1>
+        <p class="lede">A human-reviewed website audit, ready-to-paste homepage and form copy, and four response messages — delivered in 48 hours. No retainer. No website access required.</p>
+        <div class="hero-actions">
+          <a class="button" href="#request">Request a founding-client slot</a>
+          <a class="button secondary" href="#deliverables">See the deliverables</a>
+        </div>
+        <p class="price-note">Founding price: $149 for the first five completed projects. Standard price: $249.</p>
+      </div>
+      <aside class="side-proof" aria-label="How the service works">
+        <h2>One small, finished job.</h2>
+        <ol>
+          <li><strong>I inspect the public site.</strong>No analytics login or production access.</li>
+          <li><strong>You verify the business facts.</strong>No invented credentials, guarantees, or testimonials.</li>
+          <li><strong>You receive exact changes.</strong>Copy and priorities your team can use immediately.</li>
+        </ol>
+      </aside>
+    </div>
+
+    <section id="deliverables">
+      <div class="wrap">
+        <div class="section-head">
+          <div><p class="eyebrow">What arrives</p><h2>A repair list, not a vague report.</h2></div>
+          <p class="section-intro">Every observation is checked by a person before delivery. Findings distinguish visible evidence from judgment and rank the work by impact, confidence, and effort.</p>
+        </div>
+        <ol class="deliverables">
+          <li><span class="num">01</span><strong>Eight-point lead-capture review</strong><span>Headline, calls to action, tap-to-call, forms, reassurance, mobile path, acknowledgement, and follow-up.</span></li>
+          <li><span class="num">02</span><strong>Ready-to-paste website copy</strong><span>Hero, subhead, primary CTA, trust block, form prompt, and confirmation message.</span></li>
+          <li><span class="num">03</span><strong>Four response messages</strong><span>An immediate acknowledgement, two follow-ups, and a respectful close-the-loop note.</span></li>
+          <li><span class="num">04</span><strong>Prioritized handoff</strong><span>Separate 30-minute fixes, two-hour fixes, and changes that depend on the website platform.</span></li>
+          <li><span class="num">05</span><strong>Written or 20-minute walkthrough</strong><span>Choose the handoff format that creates the least friction for your team.</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="price-band" aria-labelledby="price-title">
+      <div class="wrap price-layout">
+        <div>
+          <p class="eyebrow">Founding client price</p>
+          <div class="amount" id="price-title">$149<sup>first five</sup></div>
+        </div>
+        <div class="price-copy">
+          <p>The scope is deliberately narrow so it can be completed quickly and reviewed carefully.</p>
+          <ul class="plain-list">
+            <li>Fixed price and fixed deliverables</li>
+            <li>48-hour delivery after intake is complete</li>
+            <li>No recurring contract</li>
+            <li>No production credentials required</li>
+          </ul>
+          <p>If the review cannot identify at least three specific, evidence-backed improvements within scope, the project is cancelled and refunded before final delivery. This is a deliverable guarantee, not a promise of leads or revenue.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="section-head">
+          <div><p class="eyebrow">Clear boundaries</p><h2>Exactly what this is — and is not.</h2></div>
+          <p class="section-intro">The first project stays outside your production systems. Implementation can be quoted separately only after the platform and rollback requirements are understood.</p>
+        </div>
+        <div class="scope-grid">
+          <div class="scope">
+            <h3>Included</h3>
+            <ul><li>Public website review</li><li>Conversion and messaging recommendations</li><li>Ready-to-paste draft copy</li><li>Response-message drafts</li><li>Prioritized implementation notes</li></ul>
+          </div>
+          <div class="scope no">
+            <h3>Not included</h3>
+            <ul><li>Website edits or CMS access</li><li>Ad management or ranking promises</li><li>Paid software, SMS, phone, or hosting fees</li><li>Legal, security, or accessibility certification</li><li>Guaranteed bookings, leads, or revenue</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="request">
+      <div class="wrap request">
+        <div>
+          <p class="eyebrow">Request a project</p>
+          <h2>See if the scope fits.</h2>
+          <p class="section-intro">Complete the short form to open a prefilled email to Lester. You can review and edit the request before sending it.</p>
+        </div>
+        <form id="brief-form">
+          <label>Business website<input id="website" type="url" placeholder="https://example.com" required></label>
+          <label>Highest-value service<input id="service" type="text" placeholder="Emergency HVAC repair" required></label>
+          <label>Primary desired action<select id="action"><option>Phone call</option><option>Quote form</option><option>Booked appointment</option></select></label>
+          <label>Main concern<textarea id="concern" placeholder="For example: mobile visitors cannot find the quote form."></textarea></label>
+          <button class="button" type="submit">Email project request</button>
+          <p class="form-note">The form opens your email app. This website does not store or transmit your information.</p>
+          <div class="status" id="status" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="section-head">
+          <div><p class="eyebrow">Questions</p><h2>Before you buy.</h2></div>
+          <p class="section-intro">A small project should be easy to understand without a discovery maze.</p>
+        </div>
+        <details><summary>Do you need access to our website?</summary><p>No. The Fix Pack reviews public pages and delivers recommendations and copy. Production implementation is optional and separately scoped.</p></details>
+        <details><summary>Can you guarantee more leads?</summary><p>No. Traffic quality, implementation, follow-up, pricing, competition, and seasonality all affect results. The guarantee covers the agreed deliverables and evidence-backed findings, not business outcomes.</p></details>
+        <details><summary>What starts the 48-hour clock?</summary><p>The clock starts after payment and the eight-question intake are complete. If a required business fact is missing, the deadline pauses until it is verified.</p></details>
+        <details><summary>Can you implement the fixes?</summary><p>Possibly. Implementation starts at $399 and requires a platform review, separate scope, approved access, and a rollback plan.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="wrap">Lead Capture Fix Pack · Contact: <a href="mailto:lester@moatcb.com">lester@moatcb.com</a> · Conversion and messaging guidance only · No guaranteed outcomes</div></footer>
+
+  <script>
+    const form = document.getElementById('brief-form');
+    const status = document.getElementById('status');
+    form.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      const brief = [
+        'Lead Capture Fix Pack request',
+        `Website: ${document.getElementById('website').value.trim()}`,
+        `Highest-value service: ${document.getElementById('service').value.trim()}`,
+        `Primary desired action: ${document.getElementById('action').value}`,
+        `Main concern: ${document.getElementById('concern').value.trim() || 'Not provided'}`
+      ].join('\n');
+      const subject = encodeURIComponent('Lead Capture Fix Pack request');
+      const body = encodeURIComponent(brief);
+      status.textContent = 'Opening your email app…';
+      window.location.href = `mailto:lester@moatcb.com?subject=${subject}&body=${body}`;
+    });
+  </script>
+</body>
+</html>
